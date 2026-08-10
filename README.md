@@ -1,2 +1,2 @@
 # LearnML
-I will Learn Machine Learning, Because I can! :|
+I will Learn Machine Learning, Because I can !
